@@ -1,0 +1,17 @@
+{
+  "name": "yoloswe",
+  "owner": {
+    "name": "yoloswe"
+  },
+  "metadata": {
+    "description": "Dev workflow tools for day-to-day development."
+  },
+  "plugins": [
+    {
+      "name": "review-and-fix",
+      "source": "./plugins/review-and-fix",
+      "description": "Summarize current branch work, run code review, apply feedback.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "name": "review-and-fix",
+  "description": "Summarize current branch work, run code review, apply feedback.",
+  "version": "1.0.0"
+}
