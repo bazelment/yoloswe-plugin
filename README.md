@@ -1,6 +1,8 @@
 # yoloswe
 
-Dev workflow tools for day-to-day development.
+A Claude Code plugin marketplace with tools to streamline day-to-day development. More plugins coming soon.
+
+Contributions welcome! Feel free to open issues or submit pull requests.
 
 ## Install
 
